@@ -1,0 +1,81 @@
+{
+  "case": "L101_abl_queue",
+  "resolution": 0.05000000074505806,
+  "band": {
+    "unmatched": 0.00023946360153259683,
+    "ate_rms": 0.0,
+    "ate_max": 0.0,
+    "yaw_rms": 0.0,
+    "rpe_rms": 0.0,
+    "geometry": 0.0,
+    "occ_disagree": 0.0,
+    "known_disagree": 0.0
+  },
+  "runs": [
+    {
+      "run": "ros1_0",
+      "poses": 4176,
+      "maps": 55,
+      "scans_fed": 4177
+    },
+    {
+      "run": "ros1_1",
+      "poses": 4176,
+      "maps": 55,
+      "scans_fed": 4177
+    },
+    {
+      "run": "ros1_2",
+      "poses": 4176,
+      "maps": 55,
+      "scans_fed": 4177
+    }
+  ],
+  "pairs": [
+    {
+      "a": "ros1_0",
+      "b": "ros1_1",
+      "unmatched": 0.00023946360153259683,
+      "ate_rms": 0.0,
+      "ate_max": 0.0,
+      "yaw_rms": 0.0,
+      "rpe_rms": 0.0,
+      "geometry": 0.0,
+      "occ_disagree": 0.0,
+      "known_disagree": 0.0,
+      "only_ref": 1,
+      "only_cand": 1,
+      "common": 4175
+    },
+    {
+      "a": "ros1_0",
+      "b": "ros1_2",
+      "unmatched": 0.00023946360153259683,
+      "ate_rms": 0.0,
+      "ate_max": 0.0,
+      "yaw_rms": 0.0,
+      "rpe_rms": 0.0,
+      "geometry": 0.0,
+      "occ_disagree": 0.0,
+      "known_disagree": 0.0,
+      "only_ref": 1,
+      "only_cand": 1,
+      "common": 4175
+    },
+    {
+      "a": "ros1_1",
+      "b": "ros1_2",
+      "unmatched": 0.00023946360153259683,
+      "ate_rms": 0.0,
+      "ate_max": 0.0,
+      "yaw_rms": 0.0,
+      "rpe_rms": 0.0,
+      "geometry": 0.0,
+      "occ_disagree": 0.0,
+      "known_disagree": 0.0,
+      "only_ref": 1,
+      "only_cand": 1,
+      "common": 4175
+    }
+  ]
+}

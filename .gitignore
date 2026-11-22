@@ -1,0 +1,7 @@
+/data/
+/runs/
+/upstream/
+/.venv/
+/.docker/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,4 @@
+# Jazzy image after `apt-get upgrade`, for the SBOM comparison.
+# Build: docker build -f ros2/Dockerfile.patched -t lazarus-kiro/jazzy-hector:patched .
+FROM lazarus-kiro/ros2
+RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*

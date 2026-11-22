@@ -1,0 +1,12 @@
+.git
+.venv
+.docker
+.mayor
+.pytest_cache
+__pycache__
+data
+runs
+reports
+tests
+lazarus
+upstream/.git

@@ -1,0 +1,3615 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-11-22T21:06:58Z",
+  "component": {
+   "type": "container",
+   "name": "lazarus-kiro/ros1",
+   "version": "ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:node-binary",
+     "value": "/ws/devel/lib/hector_mapping/hector_mapping"
+    }
+   ]
+  },
+  "properties": []
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libapr1@1.6.5-1ubuntu1.1?arch=amd64&distro=ubuntu-20.04",
+   "name": "libapr1",
+   "version": "1.6.5-1ubuntu1.1",
+   "purl": "pkg:deb/ubuntu/libapr1@1.6.5-1ubuntu1.1?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "apr"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.6.5-1ubuntu1.1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libaprutil1@1.6.1-4ubuntu2.2?arch=amd64&distro=ubuntu-20.04",
+   "name": "libaprutil1",
+   "version": "1.6.1-4ubuntu2.2",
+   "purl": "pkg:deb/ubuntu/libaprutil1@1.6.1-4ubuntu2.2?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "apr-util"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.6.1-4ubuntu2.2"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libboost-chrono1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "name": "libboost-chrono1.71.0",
+   "version": "1.71.0-6ubuntu6",
+   "purl": "pkg:deb/ubuntu/libboost-chrono1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "boost1.71"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.71.0-6ubuntu6"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libboost-filesystem1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "name": "libboost-filesystem1.71.0",
+   "version": "1.71.0-6ubuntu6",
+   "purl": "pkg:deb/ubuntu/libboost-filesystem1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "boost1.71"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.71.0-6ubuntu6"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libboost-regex1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "name": "libboost-regex1.71.0",
+   "version": "1.71.0-6ubuntu6",
+   "purl": "pkg:deb/ubuntu/libboost-regex1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "boost1.71"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.71.0-6ubuntu6"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libboost-thread1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "name": "libboost-thread1.71.0",
+   "version": "1.71.0-6ubuntu6",
+   "purl": "pkg:deb/ubuntu/libboost-thread1.71.0@1.71.0-6ubuntu6?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "boost1.71"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.71.0-6ubuntu6"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04",
+   "name": "libc6",
+   "version": "2.31-0ubuntu9.18",
+   "purl": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.31-0ubuntu9.18"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libconsole-bridge0.4@0.4.4+dfsg-1build1?arch=amd64&distro=ubuntu-20.04",
+   "name": "libconsole-bridge0.4",
+   "version": "0.4.4+dfsg-1build1",
+   "purl": "pkg:deb/ubuntu/libconsole-bridge0.4@0.4.4+dfsg-1build1?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "console-bridge"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.4.4+dfsg-1build1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libcrypt1@1:4.4.10-10ubuntu4?arch=amd64&distro=ubuntu-20.04",
+   "name": "libcrypt1",
+   "version": "1:4.4.10-10ubuntu4",
+   "purl": "pkg:deb/ubuntu/libcrypt1@1:4.4.10-10ubuntu4?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "libxcrypt"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1:4.4.10-10ubuntu4"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04",
+   "name": "libexpat1",
+   "version": "2.2.9-1ubuntu0.8",
+   "purl": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.2.9-1ubuntu0.8"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04",
+   "name": "libgcc-s1",
+   "version": "10.5.0-1ubuntu1~20.04",
+   "purl": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "10.5.0-1ubuntu1~20.04"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libicu66@66.1-2ubuntu2.1?arch=amd64&distro=ubuntu-20.04",
+   "name": "libicu66",
+   "version": "66.1-2ubuntu2.1",
+   "purl": "pkg:deb/ubuntu/libicu66@66.1-2ubuntu2.1?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "icu"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "66.1-2ubuntu2.1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/liblog4cxx10v5@0.10.0-15ubuntu2?arch=amd64&distro=ubuntu-20.04",
+   "name": "liblog4cxx10v5",
+   "version": "0.10.0-15ubuntu2",
+   "purl": "pkg:deb/ubuntu/liblog4cxx10v5@0.10.0-15ubuntu2?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "log4cxx"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.10.0-15ubuntu2"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04",
+   "name": "libstdc++6",
+   "version": "10.5.0-1ubuntu1~20.04",
+   "purl": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "10.5.0-1ubuntu1~20.04"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04",
+   "name": "libuuid1",
+   "version": "2.34-0.1ubuntu9.6",
+   "purl": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.34-0.1ubuntu9.6"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-actionlib@1.14.3-1focal.20250519.235901?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-actionlib",
+   "version": "1.14.3-1focal.20250519.235901",
+   "purl": "pkg:deb/ubuntu/ros-noetic-actionlib@1.14.3-1focal.20250519.235901?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-actionlib"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.14.3-1focal.20250519.235901"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-cpp-common@0.7.3-1focal.20250426.004527?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-cpp-common",
+   "version": "0.7.3-1focal.20250426.004527",
+   "purl": "pkg:deb/ubuntu/ros-noetic-cpp-common@0.7.3-1focal.20250426.004527?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-cpp-common"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.7.3-1focal.20250426.004527"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-laser-geometry@1.6.8-1focal.20250520.002454?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-laser-geometry",
+   "version": "1.6.8-1focal.20250520.002454",
+   "purl": "pkg:deb/ubuntu/ros-noetic-laser-geometry@1.6.8-1focal.20250520.002454?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-laser-geometry"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.6.8-1focal.20250520.002454"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-message-filters@1.17.4-1focal.20250519.233523?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-message-filters",
+   "version": "1.17.4-1focal.20250519.233523",
+   "purl": "pkg:deb/ubuntu/ros-noetic-message-filters@1.17.4-1focal.20250519.233523?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-message-filters"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.17.4-1focal.20250519.233523"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-rosconsole@1.14.4-1focal.20250426.230918?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-rosconsole",
+   "version": "1.14.4-1focal.20250426.230918",
+   "purl": "pkg:deb/ubuntu/ros-noetic-rosconsole@1.14.4-1focal.20250426.230918?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-rosconsole"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.14.4-1focal.20250426.230918"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-roscpp@1.17.4-1focal.20250519.225343?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-roscpp",
+   "version": "1.17.4-1focal.20250519.225343",
+   "purl": "pkg:deb/ubuntu/ros-noetic-roscpp@1.17.4-1focal.20250519.225343?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-roscpp"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.17.4-1focal.20250519.225343"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-roscpp-serialization@0.7.3-1focal.20250426.010742?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-roscpp-serialization",
+   "version": "0.7.3-1focal.20250426.010742",
+   "purl": "pkg:deb/ubuntu/ros-noetic-roscpp-serialization@0.7.3-1focal.20250426.010742?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-roscpp-serialization"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.7.3-1focal.20250426.010742"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-rostime@0.7.3-1focal.20250426.004754?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-rostime",
+   "version": "0.7.3-1focal.20250426.004754",
+   "purl": "pkg:deb/ubuntu/ros-noetic-rostime@0.7.3-1focal.20250426.004754?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-rostime"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.7.3-1focal.20250426.004754"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-tf@1.13.4-1focal.20250520.001125?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-tf",
+   "version": "1.13.4-1focal.20250520.001125",
+   "purl": "pkg:deb/ubuntu/ros-noetic-tf@1.13.4-1focal.20250520.001125?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-tf"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.13.4-1focal.20250520.001125"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-tf2@0.7.10-1focal.20250502.231751?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-tf2",
+   "version": "0.7.10-1focal.20250502.231751",
+   "purl": "pkg:deb/ubuntu/ros-noetic-tf2@0.7.10-1focal.20250502.231751?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-tf2"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.7.10-1focal.20250502.231751"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-tf2-ros@0.7.10-1focal.20250520.000336?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-tf2-ros",
+   "version": "0.7.10-1focal.20250520.000336",
+   "purl": "pkg:deb/ubuntu/ros-noetic-tf2-ros@0.7.10-1focal.20250520.000336?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-tf2-ros"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.7.10-1focal.20250520.000336"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-noetic-xmlrpcpp@1.17.4-1focal.20250519.224718?arch=amd64&distro=ubuntu-20.04",
+   "name": "ros-noetic-xmlrpcpp",
+   "version": "1.17.4-1focal.20250519.224718",
+   "purl": "pkg:deb/ubuntu/ros-noetic-xmlrpcpp@1.17.4-1focal.20250519.224718?arch=amd64&distro=ubuntu-20.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-noetic-xmlrpcpp"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.17.4-1focal.20250519.224718"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "id": "CVE-2025-49506",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-49506"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libaprutil1@1.6.1-4ubuntu2.2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "1.6.1-4ubuntu2.2+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "apr-util"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-32327",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-32327"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libaprutil1@1.6.1-4ubuntu2.2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "1.6.1-4ubuntu2.2+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "apr-util"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-34501",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-34501"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libaprutil1@1.6.1-4ubuntu2.2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "1.6.1-4ubuntu2.2+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "apr-util"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-34502",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-34502"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libaprutil1@1.6.1-4ubuntu2.2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "1.6.1-4ubuntu2.2+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "apr-util"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2023-52425",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2023-52425"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2024-28757",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2024-28757"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2024-8176",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2024-8176"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-59375",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-59375"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-66382",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-66382"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-102633",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-102633"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-113351",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-113351"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-115506",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-115506"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-117610",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-117610"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-118370",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-118370"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-124317",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-124317"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-128241",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-128241"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-24515",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-24515"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-25210",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-25210"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-32776",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-32776"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-32777",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-32777"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-32778",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-32778"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-41080",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-41080"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-45186",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-45186"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-50219",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-50219"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56131",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56131"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56132",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56132"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56403",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56403"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56404",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56404"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56405",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56405"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56406",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56406"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56407",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56407"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56408",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56408"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56409",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56409"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56410",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56410"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56411",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56411"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-56412",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-56412"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm2"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-66046",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-66046"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-72522",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-72522"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-76641",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-76641"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-76957",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-76957"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm3"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-77214",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-77214"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-93990",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-93990"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "USN-8022-1",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/USN-8022-1"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libexpat1@2.2.9-1ubuntu0.8?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.2.9-1ubuntu0.8+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "expat"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2023-4039",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2023-4039"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "10.5.0-1ubuntu1~20.04.1+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-102010",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-102010"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-114690",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-114690"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-114691",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-114691"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-115455",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-115455"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-115456",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-115456"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-125709",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-125709"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-95619",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-95619"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    },
+    {
+     "ref": "pkg:deb/ubuntu/libstdc++6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "gcc-10"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2016-20013",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2016-20013"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2018-20796",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2018-20796"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2019-1010022",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2019-1010022"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2019-1010023",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2019-1010023"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2019-1010024",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2019-1010024"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2021-33574",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2021-33574"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-15281",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-15281"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.31-0ubuntu9.18+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-8058",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-8058"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.31-0ubuntu9.18+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-0861",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-0861"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.31-0ubuntu9.18+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-0915",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-0915"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.31-0ubuntu9.18+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-100290",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-100290"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-115819",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-115819"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-121757",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-121757"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-121758",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-121758"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-122054",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-122054"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-124024",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-124024"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-18374",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-18374"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-19542",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-19542"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-4046",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-4046"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-5435",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-5435"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-5450",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-5450"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-5928",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-5928"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-6238",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-6238"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-6368",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-6368"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-6791",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-6791"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-77117",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-77117"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-80489",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-80489"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-84243",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-84243"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-8674",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-8674"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-86805",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-86805"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-89092",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-89092"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-95818",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-95818"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-97399",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-97399"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "USN-8005-1",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/USN-8005-1"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.18?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.31-0ubuntu9.18+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-5222",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-5222"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libicu66@66.1-2ubuntu2.1?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "icu"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2023-31038",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2023-31038"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/liblog4cxx10v5@0.10.0-15ubuntu2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "log4cxx"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-54812",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-54812"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/liblog4cxx10v5@0.10.0-15ubuntu2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "log4cxx"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-54813",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-54813"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/liblog4cxx10v5@0.10.0-15ubuntu2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "log4cxx"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-40023",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-40023"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/liblog4cxx10v5@0.10.0-15ubuntu2?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "log4cxx"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-14104",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-14104"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-13595",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-13595"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-27456",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-27456"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-53613",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-53613"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-53615",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-53615"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-76642",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-76642"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-78408",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-78408"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-78409",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-78409"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-78410",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-78410"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "USN-8091-1",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/USN-8091-1"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "fixed-pro"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": "2.34-0.1ubuntu9.6+esm1"
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "util-linux"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  }
+ ]
+}

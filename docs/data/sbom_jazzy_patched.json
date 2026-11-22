@@ -1,0 +1,1230 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-11-22T21:07:05Z",
+  "component": {
+   "type": "container",
+   "name": "lazarus-kiro/jazzy-hector:patched",
+   "version": "ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:node-binary",
+     "value": "/ws/install/hector_mapping/lib/hector_mapping/hector_mapping"
+    }
+   ]
+  },
+  "properties": [
+   {
+    "name": "lazarus:unowned-library",
+    "value": "/ws/install/hector_mapping/lib/libhector_mapping__rosidl_generator_c.so"
+   },
+   {
+    "name": "lazarus:unowned-library",
+    "value": "/ws/install/hector_mapping/lib/libhector_mapping__rosidl_typesupport_cpp.so"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04",
+   "name": "libc6",
+   "version": "2.39-0ubuntu8.12",
+   "purl": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.39-0ubuntu8.12"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libfmt9@9.1.0+ds1-2?arch=amd64&distro=ubuntu-24.04",
+   "name": "libfmt9",
+   "version": "9.1.0+ds1-2",
+   "purl": "pkg:deb/ubuntu/libfmt9@9.1.0+ds1-2?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "fmtlib"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "9.1.0+ds1-2"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.1?arch=amd64&distro=ubuntu-24.04",
+   "name": "libgcc-s1",
+   "version": "14.2.0-4ubuntu2~24.04.1",
+   "purl": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.1?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "gcc-14"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "14.2.0-4ubuntu2~24.04.1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/liblttng-ust-common1t64@2.13.7-1.1ubuntu2?arch=amd64&distro=ubuntu-24.04",
+   "name": "liblttng-ust-common1t64",
+   "version": "2.13.7-1.1ubuntu2",
+   "purl": "pkg:deb/ubuntu/liblttng-ust-common1t64@2.13.7-1.1ubuntu2?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ust"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.13.7-1.1ubuntu2"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/liblttng-ust1t64@2.13.7-1.1ubuntu2?arch=amd64&distro=ubuntu-24.04",
+   "name": "liblttng-ust1t64",
+   "version": "2.13.7-1.1ubuntu2",
+   "purl": "pkg:deb/ubuntu/liblttng-ust1t64@2.13.7-1.1ubuntu2?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ust"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.13.7-1.1ubuntu2"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libnuma1@2.0.18-1ubuntu0.24.04.1?arch=amd64&distro=ubuntu-24.04",
+   "name": "libnuma1",
+   "version": "2.0.18-1ubuntu0.24.04.1",
+   "purl": "pkg:deb/ubuntu/libnuma1@2.0.18-1ubuntu0.24.04.1?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "numactl"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.18-1ubuntu0.24.04.1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libspdlog1.12@1:1.12.0+ds-2build1?arch=amd64&distro=ubuntu-24.04",
+   "name": "libspdlog1.12",
+   "version": "1:1.12.0+ds-2build1",
+   "purl": "pkg:deb/ubuntu/libspdlog1.12@1:1.12.0+ds-2build1?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "spdlog"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1:1.12.0+ds-2build1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libstdc++6@14.2.0-4ubuntu2~24.04.1?arch=amd64&distro=ubuntu-24.04",
+   "name": "libstdc++6",
+   "version": "14.2.0-4ubuntu2~24.04.1",
+   "purl": "pkg:deb/ubuntu/libstdc++6@14.2.0-4ubuntu2~24.04.1?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "gcc-14"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "14.2.0-4ubuntu2~24.04.1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/libyaml-0-2@0.2.5-1build1?arch=amd64&distro=ubuntu-24.04",
+   "name": "libyaml-0-2",
+   "version": "0.2.5-1build1",
+   "purl": "pkg:deb/ubuntu/libyaml-0-2@0.2.5-1build1?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "libyaml"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.2.5-1build1"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "true"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-action-msgs@2.0.4-1noble.20261105.051812?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-action-msgs",
+   "version": "2.0.4-1noble.20261105.051812",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-action-msgs@2.0.4-1noble.20261105.051812?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-action-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.4-1noble.20261105.051812"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-ament-index-cpp@1.8.4-1noble.20261025.230122?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-ament-index-cpp",
+   "version": "1.8.4-1noble.20261025.230122",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-ament-index-cpp@1.8.4-1noble.20261025.230122?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-ament-index-cpp"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.8.4-1noble.20261025.230122"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-builtin-interfaces@2.0.4-1noble.20261104.171803?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-builtin-interfaces",
+   "version": "2.0.4-1noble.20261104.171803",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-builtin-interfaces@2.0.4-1noble.20261104.171803?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-builtin-interfaces"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.4-1noble.20261104.171803"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-geometry-msgs@5.3.8-1noble.20261105.055127?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-geometry-msgs",
+   "version": "5.3.8-1noble.20261105.055127",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-geometry-msgs@5.3.8-1noble.20261105.055127?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-geometry-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "5.3.8-1noble.20261105.055127"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-laser-geometry@2.7.2-1noble.20261105.092219?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-laser-geometry",
+   "version": "2.7.2-1noble.20261105.092219",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-laser-geometry@2.7.2-1noble.20261105.092219?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-laser-geometry"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.7.2-1noble.20261105.092219"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-libstatistics-collector@1.7.4-1noble.20261105.084333?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-libstatistics-collector",
+   "version": "1.7.4-1noble.20261105.084333",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-libstatistics-collector@1.7.4-1noble.20261105.084333?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-libstatistics-collector"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "1.7.4-1noble.20261105.084333"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-message-filters@4.11.18-1noble.20261105.090818?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-message-filters",
+   "version": "4.11.18-1noble.20261105.090818",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-message-filters@4.11.18-1noble.20261105.090818?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-message-filters"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "4.11.18-1noble.20261105.090818"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-nav-msgs@5.3.8-1noble.20261105.060954?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-nav-msgs",
+   "version": "5.3.8-1noble.20261105.060954",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-nav-msgs@5.3.8-1noble.20261105.060954?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-nav-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "5.3.8-1noble.20261105.060954"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcl@9.2.11-1noble.20261105.083913?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcl",
+   "version": "9.2.11-1noble.20261105.083913",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcl@9.2.11-1noble.20261105.083913?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcl"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "9.2.11-1noble.20261105.083913"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcl-action@9.2.11-1noble.20261105.084244?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcl-action",
+   "version": "9.2.11-1noble.20261105.084244",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcl-action@9.2.11-1noble.20261105.084244?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcl-action"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "9.2.11-1noble.20261105.084244"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcl-interfaces@2.0.4-1noble.20261105.053447?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcl-interfaces",
+   "version": "2.0.4-1noble.20261105.053447",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcl-interfaces@2.0.4-1noble.20261105.053447?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcl-interfaces"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.4-1noble.20261105.053447"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcl-logging-interface@3.1.1-1noble.20261031.122133?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcl-logging-interface",
+   "version": "3.1.1-1noble.20261031.122133",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcl-logging-interface@3.1.1-1noble.20261031.122133?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcl-logging-interface"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "3.1.1-1noble.20261031.122133"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcl-logging-spdlog@3.1.1-1noble.20261031.122410?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcl-logging-spdlog",
+   "version": "3.1.1-1noble.20261031.122410",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcl-logging-spdlog@3.1.1-1noble.20261031.122410?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcl-logging-spdlog"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "3.1.1-1noble.20261031.122410"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcl-yaml-param-parser@9.2.11-1noble.20261104.170930?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcl-yaml-param-parser",
+   "version": "9.2.11-1noble.20261104.170930",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcl-yaml-param-parser@9.2.11-1noble.20261104.170930?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcl-yaml-param-parser"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "9.2.11-1noble.20261104.170930"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rclcpp@28.1.23-1noble.20261105.084818?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rclcpp",
+   "version": "28.1.23-1noble.20261105.084818",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rclcpp@28.1.23-1noble.20261105.084818?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rclcpp"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "28.1.23-1noble.20261105.084818"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rclcpp-action@28.1.23-1noble.20261105.102757?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rclcpp-action",
+   "version": "28.1.23-1noble.20261105.102757",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rclcpp-action@28.1.23-1noble.20261105.102757?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rclcpp-action"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "28.1.23-1noble.20261105.102757"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcpputils@2.11.4-1noble.20261031.122131?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcpputils",
+   "version": "2.11.4-1noble.20261031.122131",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcpputils@2.11.4-1noble.20261031.122131?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcpputils"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.11.4-1noble.20261031.122131"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rcutils@6.7.7-1noble.20261031.121858?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rcutils",
+   "version": "6.7.7-1noble.20261031.121858",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rcutils@6.7.7-1noble.20261031.121858?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rcutils"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "6.7.7-1noble.20261031.121858"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rmw@7.3.4-1noble.20261104.092047?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rmw",
+   "version": "7.3.4-1noble.20261104.092047",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rmw@7.3.4-1noble.20261104.092047?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rmw"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "7.3.4-1noble.20261104.092047"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rmw-implementation@2.15.7-1noble.20261105.083506?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rmw-implementation",
+   "version": "2.15.7-1noble.20261105.083506",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rmw-implementation@2.15.7-1noble.20261105.083506?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rmw-implementation"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.15.7-1noble.20261105.083506"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rosgraph-msgs@2.0.4-1noble.20261105.054006?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rosgraph-msgs",
+   "version": "2.0.4-1noble.20261105.054006",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rosgraph-msgs@2.0.4-1noble.20261105.054006?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rosgraph-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.4-1noble.20261105.054006"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rosidl-dynamic-typesupport@0.1.2-3noble.20261104.091531?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rosidl-dynamic-typesupport",
+   "version": "0.1.2-3noble.20261104.091531",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rosidl-dynamic-typesupport@0.1.2-3noble.20261104.091531?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rosidl-dynamic-typesupport"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.1.2-3noble.20261104.091531"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rosidl-runtime-c@4.6.10-1noble.20261104.081319?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rosidl-runtime-c",
+   "version": "4.6.10-1noble.20261104.081319",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rosidl-runtime-c@4.6.10-1noble.20261104.081319?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rosidl-runtime-c"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "4.6.10-1noble.20261104.081319"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rosidl-typesupport-c@3.2.3-1noble.20261104.091547?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rosidl-typesupport-c",
+   "version": "3.2.3-1noble.20261104.091547",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rosidl-typesupport-c@3.2.3-1noble.20261104.091547?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rosidl-typesupport-c"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "3.2.3-1noble.20261104.091547"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rosidl-typesupport-cpp@3.2.3-1noble.20261104.170227?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rosidl-typesupport-cpp",
+   "version": "3.2.3-1noble.20261104.170227",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rosidl-typesupport-cpp@3.2.3-1noble.20261104.170227?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rosidl-typesupport-cpp"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "3.2.3-1noble.20261104.170227"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-rosidl-typesupport-introspection-cpp@4.6.10-1noble.20261104.092402?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-rosidl-typesupport-introspection-cpp",
+   "version": "4.6.10-1noble.20261104.092402",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-rosidl-typesupport-introspection-cpp@4.6.10-1noble.20261104.092402?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-rosidl-typesupport-introspection-cpp"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "4.6.10-1noble.20261104.092402"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-sensor-msgs@5.3.8-1noble.20261105.060814?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-sensor-msgs",
+   "version": "5.3.8-1noble.20261105.060814",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-sensor-msgs@5.3.8-1noble.20261105.060814?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-sensor-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "5.3.8-1noble.20261105.060814"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-service-msgs@2.0.4-1noble.20261104.172346?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-service-msgs",
+   "version": "2.0.4-1noble.20261104.172346",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-service-msgs@2.0.4-1noble.20261104.172346?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-service-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.4-1noble.20261104.172346"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-statistics-msgs@2.0.4-1noble.20261105.053737?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-statistics-msgs",
+   "version": "2.0.4-1noble.20261105.053737",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-statistics-msgs@2.0.4-1noble.20261105.053737?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-statistics-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.4-1noble.20261105.053737"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-std-msgs@5.3.8-1noble.20261105.053803?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-std-msgs",
+   "version": "5.3.8-1noble.20261105.053803",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-std-msgs@5.3.8-1noble.20261105.053803?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-std-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "5.3.8-1noble.20261105.053803"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-std-srvs@5.3.8-1noble.20261105.053807?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-std-srvs",
+   "version": "5.3.8-1noble.20261105.053807",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-std-srvs@5.3.8-1noble.20261105.053807?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-std-srvs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "5.3.8-1noble.20261105.053807"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-tf2@0.36.23-1noble.20261105.065623?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-tf2",
+   "version": "0.36.23-1noble.20261105.065623",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-tf2@0.36.23-1noble.20261105.065623?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-tf2"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.36.23-1noble.20261105.065623"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-tf2-msgs@0.36.23-1noble.20261105.060904?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-tf2-msgs",
+   "version": "0.36.23-1noble.20261105.060904",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-tf2-msgs@0.36.23-1noble.20261105.060904?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-tf2-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.36.23-1noble.20261105.060904"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-tf2-ros@0.36.23-1noble.20261105.103321?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-tf2-ros",
+   "version": "0.36.23-1noble.20261105.103321",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-tf2-ros@0.36.23-1noble.20261105.103321?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-tf2-ros"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "0.36.23-1noble.20261105.103321"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-tracetools@8.2.6-1noble.20261031.121956?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-tracetools",
+   "version": "8.2.6-1noble.20261031.121956",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-tracetools@8.2.6-1noble.20261031.121956?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-tracetools"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "8.2.6-1noble.20261031.121956"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-type-description-interfaces@2.0.4-1noble.20261105.051836?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-type-description-interfaces",
+   "version": "2.0.4-1noble.20261105.051836",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-type-description-interfaces@2.0.4-1noble.20261105.051836?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-type-description-interfaces"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.0.4-1noble.20261105.051836"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-unique-identifier-msgs@2.5.1-1noble.20261104.171806?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-unique-identifier-msgs",
+   "version": "2.5.1-1noble.20261104.171806",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-unique-identifier-msgs@2.5.1-1noble.20261104.171806?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-unique-identifier-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "2.5.1-1noble.20261104.171806"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:deb/ubuntu/ros-jazzy-visualization-msgs@5.3.8-1noble.20261105.062110?arch=amd64&distro=ubuntu-24.04",
+   "name": "ros-jazzy-visualization-msgs",
+   "version": "5.3.8-1noble.20261105.062110",
+   "purl": "pkg:deb/ubuntu/ros-jazzy-visualization-msgs@5.3.8-1noble.20261105.062110?arch=amd64&distro=ubuntu-24.04",
+   "properties": [
+    {
+     "name": "lazarus:source",
+     "value": "ros-jazzy-visualization-msgs"
+    },
+    {
+     "name": "lazarus:source-version",
+     "value": "5.3.8-1noble.20261105.062110"
+    },
+    {
+     "name": "lazarus:osv-covered",
+     "value": "false"
+    }
+   ]
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "id": "CVE-2016-20013",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2016-20013"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-100290",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-100290"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-115819",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-115819"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-121757",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-121757"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-121758",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-121758"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-124024",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2026-124024"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.12?arch=amd64&distro=ubuntu-24.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "glibc"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2025-6140",
+   "source": {
+    "name": "OSV.dev",
+    "url": "https://api.osv.dev/v1/vulns/UBUNTU-CVE-2025-6140"
+   },
+   "affects": [
+    {
+     "ref": "pkg:deb/ubuntu/libspdlog1.12@1:1.12.0+ds-2build1?arch=amd64&distro=ubuntu-24.04"
+    }
+   ],
+   "properties": [
+    {
+     "name": "lazarus:class",
+     "value": "no-fix"
+    },
+    {
+     "name": "lazarus:fixed",
+     "value": ""
+    },
+    {
+     "name": "lazarus:source-package",
+     "value": "spdlog"
+    },
+    {
+     "name": "lazarus:exploited",
+     "value": "false"
+    }
+   ]
+  }
+ ]
+}

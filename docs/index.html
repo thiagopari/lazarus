@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lazarus: hector_mapping from ROS 1 Noetic to ROS 2 Jazzy</title>
+<style>
+:root { --bg:#0b0d10; --panel:#141a1f; --line:#2b353d; --text:#e8e4da; --mute:#b4bcc2;
+        --ok:#7ee0a1; --bad:#ff9a8f; --warn:#f2d27a; --link:#8fd3ff; --glow:#3ddc97; }
+* { box-sizing:border-box; }
+body { margin:0; background:radial-gradient(ellipse at top, #12201c 0, var(--bg) 55%) no-repeat, var(--bg);
+       color:var(--text); font:16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width:1000px; margin:0 auto; padding:32px 20px 64px; }
+h1 { font-size:2.4rem; margin:0 0 4px; letter-spacing:.02em; text-shadow:0 0 18px rgba(61,220,151,.45); }
+h2 { margin:44px 0 12px; font-size:1.4rem; border-bottom:1px solid var(--line); padding-bottom:6px; }
+p, li { color:var(--text); }
+.sub { color:var(--mute); margin:0 0 16px; }
+a { color:var(--link); }
+a:focus-visible { outline:2px solid var(--warn); outline-offset:2px; }
+table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); font-size:.95rem; }
+th, td { padding:8px 10px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+th { color:var(--mute); font-weight:600; }
+td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+.pass { color:var(--ok); font-weight:700; }
+.fail { color:var(--bad); font-weight:700; }
+.warn { color:var(--warn); font-weight:700; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(420px, 1fr)); gap:16px; }
+figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:12px; }
+figure img { width:100%; height:auto; display:block; border-radius:4px; background:#fff; }
+figcaption { color:var(--mute); margin-top:8px; font-size:.9rem; }
+.verdict { font-size:1.2rem; margin:0 0 8px; }
+.note { color:var(--mute); font-size:.9rem; }
+code { background:#1c242b; padding:1px 5px; border-radius:3px; }
+@media (max-width:520px) { .cards { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Lazarus</h1>
+<p class="sub">Kiroween 2026, Resurrection category. hector_mapping, raised from ROS 1 Noetic (end of life May 2025) on ROS 2 Jazzy, with an oracle that checks the port behaves like the original.</p>
+<p><a href="https://github.com/thiagopari/lazarus">Source repository</a> · <a href="data/sbom.md">SBOM summary</a></p>
+
+<h2>Verdict per case</h2>
+<table>
+<thead><tr><th>Case</th><th>Verdict</th><th class="n">ROS 1 poses</th><th class="n">ROS 2 poses</th><th class="n">Last maps</th><th class="n">Worst unmatched (floor 1 %)</th><th>Other metrics</th></tr></thead>
+<tbody>
+<tr><td>L101</td><td class="pass">PASS</td><td class="n">4177, 4177, 4177</td><td class="n">4176, 4175, 4175</td><td class="n">55 each</td><td class="n">0.048 %</td><td>all 0</td></tr>
+<tr><td>Arena</td><td class="pass">PASS</td><td class="n">10282, 10272, 10278</td><td class="n">10348, 10349, 10348</td><td class="n">132 each</td><td class="n">0.74 %</td><td>all 0</td></tr>
+</tbody>
+</table>
+<p class="note">Three ROS 1 and three ROS 2 runs per case. The tolerance of each metric is the larger of the ROS 1 run-to-run spread and a fixed floor. Pose counts differ because the recorder drops poses; the poses that were recorded match exactly. Data: <a href="data/L101.json">L101.json</a>, <a href="data/Arena.json">Arena.json</a>.</p>
+
+<h2>Overlays</h2>
+<div class="cards">
+<figure><img src="img/L101.png" alt="L101 oracle overlay: ROS 1 and ROS 2 trajectories coincide, both maps look the same, and the occupied-cell difference plot is nearly empty." width="1080" height="1080"><figcaption>L101: trajectories, both last maps, and occupied-cell difference.</figcaption></figure>
+<figure><img src="img/Arena.png" alt="Arena oracle overlay: ROS 1 and ROS 2 trajectories coincide, both maps look the same, and the occupied-cell difference plot is nearly empty." width="1080" height="1080"><figcaption>Arena: the same four panels.</figcaption></figure>
+</div>
+
+<h2>Negative controls (mutants)</h2>
+<p>Each mutant is the port with one deliberate one-line bug. The oracle must say FAIL.</p>
+<table>
+<thead><tr><th>Mutant</th><th>Bug</th><th>Verdict</th><th class="n">ATE RMS</th><th class="n">Occupied-cell disagreement</th></tr></thead>
+<tbody>
+<tr><td><code>param_typo</code></td><td>parameter misspelt, YAML value ignored</td><td class="fail">FAIL</td><td class="n">0.208 m</td><td class="n">59.7 %</td></tr>
+<tr><td><code>stamp_now</code></td><td>pose stamped with <code>now()</code></td><td class="fail">FAIL</td><td class="n">NaN (100 % unmatched)</td><td class="n">0 %</td></tr>
+<tr><td><code>origin_fix</code></td><td>upstream origin quirk "fixed"</td><td class="fail">FAIL</td><td class="n">0 m</td><td class="n">0 % (geometry metric 2, tolerance 0)</td></tr>
+</tbody>
+</table>
+<div class="cards" style="margin-top:16px">
+<figure><img src="img/L101_mut_param_typo.png" alt="param_typo mutant overlay: the red trajectory departs from the grey one and the difference plot shows many cells." width="1080" height="1080"><figcaption><code>param_typo</code>: pose and map differ.</figcaption></figure>
+<figure><img src="img/L101_mut_origin_fix.png" alt="origin_fix mutant overlay: trajectories coincide, the map is shifted by half a cell." width="1080" height="1080"><figcaption><code>origin_fix</code>: map geometry only.</figcaption></figure>
+</div>
+
+<h2>SBOM and CVEs</h2>
+<p>Runtime closure of the node binary (<code>ldd</code> inside each image, owning dpkg package and version), looked up in OSV.dev against the Ubuntu LTS and Ubuntu Pro feeds. KEV is the CISA Known Exploited Vulnerabilities catalogue.</p>
+<table>
+<thead><tr><th>Image</th><th class="n">Packages</th><th class="n">Not covered by OSV</th><th class="n">CVEs</th><th class="n">Fixed in free updates</th><th class="n">Fixed only in Pro</th><th class="n">No fix</th><th class="n">In KEV</th><th>CycloneDX 1.5</th></tr></thead>
+<tbody>
+<tr><td>Noetic (Ubuntu 20.04)</td><td class="n">27</td><td class="n">12</td><td class="n">100</td><td class="n">0</td><td class="n">37</td><td class="n">63</td><td class="n">0</td><td><a href="data/sbom_noetic.json">json</a></td></tr>
+<tr><td>Jazzy (Ubuntu 24.04)</td><td class="n">47</td><td class="n">38</td><td class="n">14</td><td class="n">7</td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td><a href="data/sbom_jazzy.json">json</a></td></tr>
+<tr><td>Jazzy after <code>apt-get upgrade</code></td><td class="n">47</td><td class="n">38</td><td class="n">7</td><td class="n">0</td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td><a href="data/sbom_jazzy_patched.json">json</a></td></tr>
+</tbody>
+</table>
+<p class="note">Caveats: two bags and one node; libraries opened with <code>dlopen</code> (RMW plug-ins) are not counted; ROS packages have no OSV feed, so they are listed but not queried. A listed CVE means the installed version is affected, not that the node reaches the flaw.</p>
+
+<h2>Credits</h2>
+<p>hector_mapping is &copy; Team Hector, TU Darmstadt, BSD licensed; the port keeps its licence and headers. The 2011 bags come from the Google Code archive. All code and specs in this repo were generated by Kiro.</p>
+</main>
+</body>
+</html>
