@@ -53,6 +53,7 @@ fi
 
 # 4. prep (skipped when bag and prep.py are unchanged)
 prep_hash=$(cat lazarus/prep.py | sha256sum | cut -d' ' -f1)
+mkdir -p data/in
 for entry in "${BAGS[@]}"; do
   IFS='|' read -r case file sha <<<"$entry"
   stamp=data/in/$case/.prep_stamp

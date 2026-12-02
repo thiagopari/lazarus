@@ -23,7 +23,7 @@ github.com/tu-darmstadt-ros-pkg/hector_slam at
 ## The three pieces
 
 1. **The port.** `ros2_ws/src/hector_mapping`, written file by file from upstream
-   with the hazards in `PORTING_NOTES.md`. The ROS 1 reference is the unmodified
+   with the hazards in `ros2_ws/src/hector_mapping/PORTING_NOTES.md`. The ROS 1 reference is the unmodified
    upstream package built in `ros1/Dockerfile`.
 2. **The equivalence oracle.** `lazarus/oracle.py` compares `/slam_out_pose` and the
    last `/map` of ROS 1 runs against ROS 2 runs, using the run-to-run spread of
@@ -57,7 +57,7 @@ poses (see Caveats). Reports: `reports/L101.md`, `reports/Arena.md`.
 
 Details are in the Negative controls section.
 
-### SBOM and CVEs (runtime closure of the node binary)
+### SBOM and CVEs (runtime closure of the node binary, OSV run of Nov 22)
 
 | Image | Packages | Not covered by OSV | CVEs | Fixed in free updates | Fixed only in Pro | No fix | In KEV |
 |---|---|---|---|---|---|---|---|
@@ -69,7 +69,8 @@ Source: `reports/sbom.md` and `reports/sbom_*.json`. Noetic's 100 findings are
 mostly expat (39) and glibc (34). Updating Jazzy for free removes every
 fixable finding; the seven left have no fix in either feed. On Noetic no
 finding has a free update, and 37 are fixed only with Ubuntu Pro. No finding is
-in the CISA KEV catalogue.
+in the CISA KEV catalogue. OSV is a live feed, so the counts move: a Dec 1
+re-run found 102 (Noetic), 16 (Jazzy) and 9 (Jazzy patched).
 
 ## Determinism: what it took to make the replay repeatable
 
@@ -133,10 +134,10 @@ What the data says:
 - Load: each ablation ran 3 containers; the fixed main bench ran 3+3.
 
 Could the oracle have caught the `param_typo` bug without these fixes? No. On
-L101 its ATE RMS is 0.208 m (`reports/L101_mut_param_typo.md`), below the 0.588 m
-ATE RMS band of the upstream-defaults setup on the same bag
-(`reports/L101_abl_upstream.md`); that band is also above the oracle's 0.5 m
-limit, so the verdict would be INCONCLUSIVE. Four more of its pose and map
+L101 its ATE RMS is 0.208 m (`reports/L101_mut_param_typo.md`), below the ATE RMS band of the
+upstream-defaults setup on the same bag: 0.588 m on the Nov 22 bench
+(`reports/L101_abl_upstream.md`) and 0.480 m on a Dec 1 rerun. Both bands are
+above 0.208 m, so the conclusion holds for either. Four more of its pose and map
 metrics (ATE max 1.54 m, yaw 0.284, occupied-cell disagreement 0.597, known-cell
 disagreement 0.101) also fall below the matching upstream-defaults bands; only
 RPE RMS (0.0564 against 0.0555) is above its band, by 1.6 %.
@@ -147,7 +148,7 @@ RPE RMS (0.0564 against 0.0555) is above its band, by 1.6 %.
 (`docker build --build-arg MUTANT=<name> -f ros2/Dockerfile -t
 lazarus-kiro/ros2-mut-<name> .`). It exits non-zero if the pattern is not found
 exactly once. Each mutant builds without warnings and runs to the end. Judged
-with `python -m lazarus.oracle L101 --cand mut_<name> --name L101_mut_<name>`:
+with `.venv/bin/python -m lazarus.oracle L101 --cand mut_<name> --name L101_mut_<name>`:
 
 | Mutant | Bug | Verdict | Caught by |
 |---|---|---|---|
@@ -161,18 +162,32 @@ Reports: `reports/L101_mut_<name>.{md,json,png}`.
 
 ```
 ./fetch.sh                  # upstream, bags, venv, prepped inputs (idempotent)
+docker build -f ros1/Dockerfile -t lazarus-kiro/ros1 .
+docker build -f ros2/Dockerfile -t lazarus-kiro/ros2 .
 ./bench.sh <case> <N>       # N ROS 1 + N ROS 2 replays at once, then the oracle
 ABLATE=<name> ./bench.sh <case> <N>   # one fix off, band report only (see below)
 .venv/bin/python -m pytest -q
 
+# ABLATE=settle and ABLATE=upstream read data/in/<case>_nosettle; make it first
+# (<file>: Team_Hector_MappingBox_L101_Building.bag or
+#  Team_Hector_MappingBox_RoboCup_2011_Rescue_Arena.bag)
+.venv/bin/python -m lazarus.prep data/bags/<file> --no-settle --case <case>_nosettle
+
+# Mutants (after ./bench.sh L101 <N>, which makes the ros1_<i> runs);
+# build the image (see Negative controls), replay i = 0 .. N-1, then judge
+./replay.sh ros2 L101 mut_<name>_<i> lazarus-kiro/ros2-mut-<name>
+.venv/bin/python -m lazarus.oracle L101 --cand mut_<name> --name L101_mut_<name>
+
 # SBOM and CVE report (needs Docker and network; KEV file is gitignored)
-python -m lazarus.sbom --fetch-kev
+.venv/bin/python -m lazarus.sbom --fetch-kev
 docker build -f ros2/Dockerfile.patched -t lazarus-kiro/jazzy-hector:patched .
-python -m lazarus.sbom lazarus-kiro/ros1 /ws/devel/lib/hector_mapping/hector_mapping 20.04 reports/sbom_noetic.json
-python -m lazarus.sbom lazarus-kiro/ros2 /ws/install/hector_mapping/lib/hector_mapping/hector_mapping 24.04 reports/sbom_jazzy.json
-python -m lazarus.sbom lazarus-kiro/jazzy-hector:patched /ws/install/hector_mapping/lib/hector_mapping/hector_mapping 24.04 reports/sbom_jazzy_patched.json
-python -m lazarus.sbom --summary reports/sbom.md Noetic=reports/sbom_noetic.json Jazzy=reports/sbom_jazzy.json "Jazzy patched=reports/sbom_jazzy_patched.json"
+.venv/bin/python -m lazarus.sbom lazarus-kiro/ros1 /ws/devel/lib/hector_mapping/hector_mapping 20.04 reports/sbom_noetic.json
+.venv/bin/python -m lazarus.sbom lazarus-kiro/ros2 /ws/install/hector_mapping/lib/hector_mapping/hector_mapping 24.04 reports/sbom_jazzy.json
+.venv/bin/python -m lazarus.sbom lazarus-kiro/jazzy-hector:patched /ws/install/hector_mapping/lib/hector_mapping/hector_mapping 24.04 reports/sbom_jazzy_patched.json
+.venv/bin/python -m lazarus.sbom --summary reports/sbom.md Noetic=reports/sbom_noetic.json Jazzy=reports/sbom_jazzy.json "Jazzy patched=reports/sbom_jazzy_patched.json"
 ```
+
+`bench.sh` rewrites the tracked `reports/<case>*` files; `git checkout reports/` restores the published ones.
 
 The results page is `docs/index.html` (static, no scripts).
 

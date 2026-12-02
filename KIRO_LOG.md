@@ -83,3 +83,18 @@ Screenshot: playwright-core is not installed, so system Chrome headless
 the repo (listing only, nothing read).
 
 Wave 4b: anchored `.gitignore` rules (`/data/`, `/runs/`, `/upstream/`, `/.venv/`, `/.docker/`) so `docs/data/` is tracked-able; all `docs/index.html` links exist and none is ignored; top-level `data/` still ignored.
+
+## Wave 6: fresh-clone fixes
+
+A fresh clone following the README hit gaps; fixed with a small diff.
+`fetch.sh` now runs `mkdir -p data/in` before the prep loop, so `tee` can open
+its log on the first run. README "How to run" gained the two image builds, the
+`--no-settle` prep line for `ABLATE=settle|upstream`, the mutant replay step,
+`.venv/bin/python` for every `lazarus` command, and a note that `bench.sh`
+rewrites tracked reports. `PORTING_NOTES.md` now has its full path. The SBOM
+table is labelled as the Nov 22 OSV run, with the Dec 1 counts (102, 16, 9).
+The upstream-defaults paragraph cites both ATE RMS bands (0.588 m Nov 22,
+0.480 m Dec 1); the INCONCLUSIVE claim was dropped because with the 0.480 m
+band (below the oracle's 10-cell, 0.5 m limit) the verdict depends on bands
+for other metrics that were not recorded in the repo. `bash -n fetch.sh` and
+`pytest -q` (18 passed) were run; `fetch.sh`, `bench.sh` and Docker were not.
